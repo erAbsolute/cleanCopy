@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clean Copy</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <div class="popup-header">
+      <h2>Clean Copy</h2>
+    </div>
+    
+    <div class="popup-content">
+      <button id="copyWithParams" class="btn btn-primary">
+        <span class="btn-icon">📋</span>
+        <span class="btn-text">Copy URL</span>
+        <span class="btn-hint">(with parameters)</span>
+      </button>
+      
+      <button id="copyWithoutParams" class="btn btn-secondary">
+        <span class="btn-icon">🧹</span>
+        <span class="btn-text">Copy Clean URL</span>
+        <span class="btn-hint">(without parameters)</span>
+      </button>
+    </div>
+
+    <div id="notification" class="notification"></div>
+
+    <div class="popup-footer">
+      <small>Shortcuts: <strong>Ctrl+Alt+C</strong> (URL) | <strong>Ctrl+Alt+X</strong> (Clean)</small>
+      <button id="openOptions" class="btn-options">⚙️ Options</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

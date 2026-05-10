@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clean Copy - Options</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="options-container">
+    <div class="options-header">
+      <h1>Clean Copy Settings</h1>
+      <p>Customize your keyboard shortcuts</p>
+    </div>
+
+    <div class="options-content">
+      <div class="settings-section">
+        <h2>Keyboard Shortcuts</h2>
+        <p class="section-description">Define custom keyboard shortcuts for quick copying</p>
+
+        <div class="setting-item">
+          <label for="shortcut-with-params">
+            <span class="label-title">Copy URL with Parameters</span>
+            <span class="label-hint">Current: Ctrl+Alt+C</span>
+          </label>
+          <input 
+            type="text" 
+            id="shortcut-with-params" 
+            class="shortcut-input" 
+            placeholder="e.g., Ctrl+Alt+C"
+            title="Format: Ctrl/Alt/Command + Shift (optional) + Key (A-Z, 0-9, F1-F12, etc.)"
+          >
+          <div class="hint-text">Format: Ctrl+Alt+Key or Alt+Shift+Key (Key: A-Z, 0-9, F1-F12)</div>
+          <div id="error-with-params" class="error-text"></div>
+        </div>
+
+        <div class="setting-item">
+          <label for="shortcut-without-params">
+            <span class="label-title">Copy URL without Parameters</span>
+            <span class="label-hint">Current: Ctrl+Alt+X</span>
+          </label>
+          <input 
+            type="text" 
+            id="shortcut-without-params" 
+            class="shortcut-input" 
+            placeholder="e.g., Ctrl+Alt+X"
+            title="Format: Ctrl/Alt/Command + Shift (optional) + Key (A-Z, 0-9, F1-F12, etc.)"
+          >
+          <div class="hint-text">Format: Ctrl+Alt+Key or Alt+Shift+Key (Key: A-Z, 0-9, F1-F12)</div>
+          <div id="error-without-params" class="error-text"></div>
+        </div>
+      </div>
+
+      <div class="settings-section">
+        <h2>Information</h2>
+        <div class="info-box">
+          <p><strong>Valid Key Combinations:</strong></p>
+          <ul>
+            <li><code>Ctrl+Alt+Key</code> — Primary modifier (Ctrl or Command on Mac)</li>
+            <li><code>Alt+Shift+Key</code> — Alternative modifier (Alt on Windows, Option on Mac)</li>
+            <li><code>Key</code> can be: A-Z, 0-9, F1-F12, Comma, Period, Home, End, PageUp, PageDown, Space</li>
+            <li>Both shortcuts must be unique (cannot duplicate)</li>
+            <li>Some shortcuts may be reserved by Firefox or your system</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="button-group">
+        <button id="saveBtn" class="btn btn-save">💾 Save Settings</button>
+        <button id="resetBtn" class="btn btn-reset">↻ Reset to Defaults</button>
+      </div>
+
+      <div id="notification" class="notification"></div>
+    </div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

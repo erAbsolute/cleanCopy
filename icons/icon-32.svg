@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Document/clipboard icon -->
+  <rect x="8" y="4" width="16" height="22" rx="2" fill="none" stroke="#667eea" stroke-width="2"/>
+  <!-- Copy lines -->
+  <line x1="12" y1="10" x2="20" y2="10" stroke="#667eea" stroke-width="1.5"/>
+  <line x1="12" y1="16" x2="20" y2="16" stroke="#667eea" stroke-width="1.5"/>
+  <line x1="12" y1="22" x2="20" y2="22" stroke="#667eea" stroke-width="1.5"/>
+  <!-- Duplicate icon (offset) -->
+  <rect x="4" y="8" width="16" height="22" rx="2" fill="none" stroke="#764ba2" stroke-width="2" opacity="0.6"/>
+</svg>
